@@ -128,7 +128,9 @@ images:
       tags:
         - tag: 'coq_{matrix[tag]}'
   - matrix:
-      <<: *matrix_408_up_flambda
+      tag:
+        - '4.11.2-flambda'
+        - '4.09.1-flambda'
     build:
       <<: *build_408_up_flambda
       keywords: ['coq']
